@@ -1,0 +1,29 @@
+
+# Java / Maven
+backend/target/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local configuration
+application-local.properties
+
+# IDE files
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

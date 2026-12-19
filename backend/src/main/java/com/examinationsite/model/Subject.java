@@ -1,0 +1,20 @@
+package com.examinationsite.model;
+
+import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Entity
+@Table(name = "subjects")
+@Getter @Setter @NoArgsConstructor
+public class Subject {
+    @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    @Column(nullable = false, unique = true, length = 80)
+    private String name;
+
+    @Column(length = 300)
+    private String description;
+}

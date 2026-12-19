@@ -1,0 +1,14 @@
+# Optional: runs MySQL only. Start the backend and frontend as described in README.md
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: examinationsite-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: examinationsite
+    ports:
+      - "3307:3306"
+    volumes:
+      - examdata:/var/lib/mysql
+volumes:
+  examdata:
